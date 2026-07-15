@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: owasp-scanner
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+
+logging:
+  level:
+    com.security.scanner: INFO
+    org.apache.hc: WARN
+
+owasp:
+  scanner:
+    max-connections: 50
+    connect-timeout: 10000
+    socket-timeout: 15000
+    max-retries: 2

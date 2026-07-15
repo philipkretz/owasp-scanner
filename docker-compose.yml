@@ -1,0 +1,8 @@
+services:
+  owasp-scanner:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - JAVA_OPTS=-Xmx512m
+    restart: unless-stopped

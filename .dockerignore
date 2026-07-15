@@ -1,0 +1,7 @@
+.git
+target/
+*.md
+LICENSE
+.idea/
+.vscode/
+.mvn/wrapper/maven-wrapper.jar
